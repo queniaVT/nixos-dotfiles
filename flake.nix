@@ -38,7 +38,7 @@
 					programs = {
 						anime-game-launcher.enable = true;
 						anime-games-launcher.enable = false;
-						honkers-railway-launcher.enable = false;
+						honkers-railway-launcher.enable = true;
 						honkers-launcher.enable = false;
 						wavey-launcher.enable = false;
 						sleepy-launcher.enable = false;

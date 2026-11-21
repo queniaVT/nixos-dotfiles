@@ -43,7 +43,7 @@ window-rule {
 	open-focused false
 }
 window-rule {
-	match at-startup=true app-id="discord"
+	match app-id="discord"
 	open-maximized true
 	open-on-output "DP-2"
 	open-on-workspace "2b"
