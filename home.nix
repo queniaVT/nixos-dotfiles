@@ -81,6 +81,7 @@ in
 			nil # nix lsp
 			lua-language-server # lua lsp
 			rust-analyzer # rust lsp
+			slint-lsp # slint lsp
 			vscode-langservers-extracted # html/css lsp
 			csharp-ls # c# lsp
 			typescript-language-server # js/ts lsp
