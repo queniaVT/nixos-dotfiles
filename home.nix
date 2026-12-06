@@ -40,6 +40,7 @@ in
 			discord
 			inputs.fluxer.packages.${pkgs.stdenv.hostPlatform.system}.fluxer-canary
 			strawberry
+			jellyfin-desktop
 			inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 			pavucontrol
 			libreoffice
