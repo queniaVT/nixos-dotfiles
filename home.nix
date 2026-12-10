@@ -1,4 +1,4 @@
-{config, pkgs, inputs, hostName, ...}:
+{pkgs, inputs, hostName, ...}:
 let
 	hostConfigs = {
 		gayming-station = ./niri/hosts/gayming-station.kdl;
@@ -41,6 +41,7 @@ in
 			inputs.fluxer.packages.${pkgs.stdenv.hostPlatform.system}.fluxer-canary
 			strawberry
 			jellyfin-desktop
+			picard
 			inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 			pavucontrol
 			libreoffice
@@ -158,7 +159,7 @@ in
 				blink-cmp
 				friendly-snippets
 			];
-			initLua = builtins.readFile ./neovim/init.lua;
+			initLua = builtins.readFile ./nvim/init.lua;
 			viAlias = true;
 			vimAlias = true;
 		};
