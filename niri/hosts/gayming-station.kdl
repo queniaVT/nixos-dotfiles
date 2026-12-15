@@ -16,6 +16,7 @@ spawn-at-startup "kitty"
 spawn-at-startup "dolphin"
 spawn-at-startup "zen-beta"
 spawn-at-startup "nicotine-plus"
+spawn-at-startup "picard"
 spawn-at-startup "fluxer-canary"
 spawn-sh-at-startup "sleep 1 && discord"
 spawn-sh-at-startup "sleep 1 && steam"
@@ -72,6 +73,13 @@ window-rule {
 }
 window-rule {
 	match at-startup=true app-id="org.nicotine_plus.Nicotine"
+	open-maximized true
+	open-on-output "DP-3"
+	open-on-workspace "4"
+	open-focused false
+}
+window-rule {
+	match app-id="org.musicbrainz.Picard"
 	open-maximized true
 	open-on-output "DP-3"
 	open-on-workspace "4"

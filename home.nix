@@ -41,6 +41,8 @@ in
 			inputs.fluxer.packages.${pkgs.stdenv.hostPlatform.system}.fluxer-canary
 			strawberry
 			jellyfin-desktop
+			feishin
+			finamp
 			picard
 			inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 			pavucontrol
