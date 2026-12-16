@@ -62,6 +62,7 @@ prefer-no-csd
 screenshot-path "~/pictures/screenshots/screenshot-%Y-%m-%d-%H-%M-%S.png"
 binds {
 	Mod+Shift+Slash { show-hotkey-overlay; }
+	Mod+A { spawn ".config/niri/qalc.sh"; }
 	Mod+Q { spawn "kitty"; }
 	Mod+E { spawn "dolphin"; }
 	XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05+ -l 1.0"; }

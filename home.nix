@@ -41,7 +41,6 @@ in
 			inputs.fluxer.packages.${pkgs.stdenv.hostPlatform.system}.fluxer-canary
 			strawberry
 			jellyfin-desktop
-			feishin
 			finamp
 			picard
 			inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -57,6 +56,8 @@ in
 			# desktop stuffz
 			mpvpaper
 			fuzzel
+			libqalculate
+			wl-clipboard
 			dunst
 			playerctl
 			xwayland-satellite
@@ -195,6 +196,10 @@ in
 		"fuzzel/fuzzel.ini".source = ./fuzzel/fuzzel.ini;
 	};
 	home.file = {
+		".config/niri/qalc.sh" = {
+			source = ./niri/scripts/qalc.sh;
+			executable = true;
+		};
 		".config/niri/set-wallpaper.sh" = {
 			source = ./niri/scripts/set-wallpaper.sh;
 			executable = true;
