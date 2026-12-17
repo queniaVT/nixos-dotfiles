@@ -12,7 +12,7 @@ output "HDMI-A-1" {
 	mode "1920x1080@60"
 	position x=-1920 y=0
 }
-spawn-at-startup "sh" "-c" ".config/niri/start-strawberry.sh & sleep 1; zen-beta & sleep 1; steam & sleep 1; fluxer-canary & sleep 1; kitty & sleep 1; discord & sleep 1; dolphin & sleep 1; picard & sleep 1; nicotine-plus & sleep 1;"
+spawn-sh-at-startup ".config/niri/start-strawberry.sh & sleep 1 && dolphin & sleep 1 && picard & sleep 1 && zen-beta & sleep 1 && steam & sleep 1 && fluxer-canary & sleep 1 && kitty & sleep 1 && discord & sleep 1 && nicotine-plus &"
 spawn-at-startup "/mnt/data/documents/apps/mp/musicpresence-2.3.5-linux-x86_64.AppImage"
 workspace "1a" {
 	open-on-output "DP-3"
