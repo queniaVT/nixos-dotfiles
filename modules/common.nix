@@ -111,6 +111,7 @@
 		isNormalUser = true;
 		openssh.authorizedKeys.keys = [
 			"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG6w7VubW0B4SLF2DGCqOeJU3X/6zCpXBYvFraisjyQc queniaVT@proton.me" # dprk-gov-surveillance-device
+			"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOhtnBjOoQb7e0ZD88rsi6XPnswBHqgWWfdxna6WP0Kf queniaVT@proton.me" # laptop
 		];
 		extraGroups = ["wheel" "dialout"];
 	};
