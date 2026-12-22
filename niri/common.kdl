@@ -52,9 +52,7 @@ layout {
 		color "#0007"
 	}
 }
-spawn-at-startup "dunst"
-spawn-sh-at-startup ".config/niri/set-wallpaper.sh"
-spawn-sh-at-startup "blueman-applet"
+spawn-at-startup "sh" "-c" "dunst & sleep 1; .config/niri/set-wallpaper.sh & sleep 1; blueman-applet & sleep 1;"
 hotkey-overlay {
 	skip-at-startup
 }
