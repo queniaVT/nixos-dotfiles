@@ -76,6 +76,7 @@ in
 			direnv
 			arduino-ide
 			godot_4_7-mono
+			python3
 			gcc
 			dotnet-sdk_10
 			jdk25
